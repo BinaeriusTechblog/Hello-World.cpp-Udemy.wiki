@@ -1,0 +1,3 @@
+Welcome to the Hello-World.cpp-Udemy wiki!
+
+Der Code soll insbesondere hervorheben was es mit dem Namensraum Standard auf sich hat, und gehört zum Kurs bei etwaigen Rückfragen bitte Direktnachricht an eine meiner Social Media Profile. Dieser Code ist insbesondere für absolute Einsteiger in der Softwareentwicklung geeignet ! Beim vorliegenden Code Projekt handelt es sich mehr oder weniger um eine klassische Hallo Welt Konsolen Anwendung.
